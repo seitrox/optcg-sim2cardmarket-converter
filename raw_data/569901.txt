@@ -411,6 +411,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   <option value="569103" >BOOSTER PACK &lt;br class=&quot;spInline&quot;&gt;-PILLARS OF STRENGTH- [OP-03]</option>
                   <option value="569102" >BOOSTER PACK &lt;br class=&quot;spInline&quot;&gt;-PARAMOUNT WAR- [OP-02]</option>
                   <option value="569101" >BOOSTER PACK &lt;br class=&quot;spInline&quot;&gt;-ROMANCE DAWN- [OP-01]</option>
+                  <option value="569038" >STARTER DECK &lt;br class=&quot;spInline&quot;&gt;-Baroque Works- [ST-38]</option>
+                  <option value="569037" >STARTER DECK &lt;br class=&quot;spInline&quot;&gt;-The Desert Princess and the Pirates- [ST-37]</option>
                   <option value="569036" >STARTER DECK &lt;br class=&quot;spInline&quot;&gt;-YELLOW Eustass&quot;Captain&quot;Kid- [ST-36]</option>
                   <option value="569035" >STARTER DECK &lt;br class=&quot;spInline&quot;&gt;-RED/BLACK Sabo- [ST-35]</option>
                   <option value="569034" >STARTER DECK &lt;br class=&quot;spInline&quot;&gt;-PURPLE Charlotte Katakuri- [ST-34]</option>
@@ -1501,7 +1503,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="pageDetailCol">
           <div class="pageBtnCol">
             <a href="javascript:void(0);" onclick="cardSerchReset();" class="reset"><span class="resetIco">&#x00D7;</span> Clear</a>
-            <div class="countCol">375 Results</div>
+            <div class="countCol">376 Results</div>
           </div>
 
           <div class="pagerCol top">
@@ -17528,6 +17530,55 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </div>
 
                 <div class="getInfo"><h3>Information Obtained</h3>Pirates Party 2026 Vol. 3                                    <div class="getInfoBtnCol">
+                    <a href="./?search=true&series=569901" class="getInfoBtn">CARDS</a>
+                                      </div>
+                </div>                              </div>
+            </dd>
+          </dl>
+          
+                      
+                      
+          <a class="modalOpen" data-fancybox="group_1" data-src="#P-162"><img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/P-162.png?261124" alt="Mr.Prince"></a>
+
+                    
+          <dl class="modalCol" id="P-162">
+            <dt>
+              <button class="scrollBtn">button</button>
+              <div class="infoCol">
+                <span>P-162</span> | <span>P</span> | <span>CHARACTER</span>
+              </div>
+              <div class="cardName">Mr.Prince</div>
+            </dt>
+            <dd>
+              <div class="frontCol">
+                <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/P-162.png?261124" alt="Mr.Prince">
+                <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
+              </div>
+              <div class="rightCol">
+              <div class="backCol">
+                <div class="col2">
+                  <div class="cost"><h3>Cost</h3>1</div>
+                  <div class="attribute">
+                    <h3>Attribute</h3>
+                    <div class="attrIcon"><img src="/images/cardlist/attribute/ico_type01.png" alt="Strike"><i>Strike</i></div>
+
+                  </div>
+                </div>
+                <div class="col2">
+                  <div class="power"><h3>Power</h3>2000</div>
+                  <div class="counter"><h3>Counter</h3>2000</div>
+                </div>
+                <div class="col2">
+                <div class="color"><h3>Color</h3>Blue</div>
+                <div class="block"><h3>Block<br class="spInline"> icon</h3>5</div>
+                </div>
+                <div class="feature"><h3>Type</h3>Alabasta/Straw Hat Crew</div>
+                <div class="text"><h3>Effect</h3>Also treat this card's name as [Sanji] according to the rules.<br>[On Play] Look at 5 cards from the top of your deck; reveal up to 1 {Alabasta} type card, add it to your hand and place the rest at the bottom of your deck in any order. Then, trash 1 card from your hand.</div>
+                
+                  <button class="viewChangeBtn cardViewBtn" type="button">Switch to Card</button>
+              </div>
+
+                <div class="getInfo"><h3>Information Obtained</h3>Pirates Party 2027 Vol. 1                                    <div class="getInfoBtnCol">
                     <a href="./?search=true&series=569901" class="getInfoBtn">CARDS</a>
                                       </div>
                 </div>                              </div>
