@@ -1503,7 +1503,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="pageDetailCol">
           <div class="pageBtnCol">
             <a href="javascript:void(0);" onclick="cardSerchReset();" class="reset"><span class="resetIco">&#x00D7;</span> Clear</a>
-            <div class="countCol">17 Results</div>
+            <div class="countCol">34 Results</div>
           </div>
 
           <div class="pagerCol top">
@@ -1529,6 +1529,56 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <dd>
               <div class="frontCol">
                 <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-001.png?261124" alt="Mr.0(Crocodile)">
+                <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
+              </div>
+              <div class="rightCol">
+              <div class="backCol">
+                <div class="col2">
+                  <div class="cost"><h3>Life</h3>4</div>
+                  <div class="attribute">
+                    <h3>Attribute</h3>
+                    <div class="attrIcon"><img src="/images/cardlist/attribute/ico_type03.png" alt="Special"><i>Special</i></div>
+
+                  </div>
+                </div>
+                <div class="col2">
+                  <div class="power"><h3>Power</h3>5000</div>
+                  <div class="counter"><h3>Counter</h3>-</div>
+                </div>
+                <div class="col2">
+                <div class="color"><h3>Color</h3>Blue/Black</div>
+                <div class="block"><h3>Block<br class="spInline"> icon</h3>5</div>
+                </div>
+                <div class="feature"><h3>Type</h3>The Seven Warlords of the Sea/Baroque Works</div>
+                <div class="text"><h3>Effect</h3>[When Attacking] You may trash 1 card from your hand: Draw 1 card.<br>[Activate: Main] [Once Per Turn] You may K.O. 1 of your Characters with a type including "Baroque Works" and a base cost of 3 or more: Draw 1 card.</div>
+                
+                  <button class="viewChangeBtn cardViewBtn" type="button">Switch to Card</button>
+              </div>
+
+                <div class="getInfo"><h3>Information Obtained</h3>STARTER DECK -Baroque Works- [ST-38]                                    <div class="getInfoBtnCol">
+                    <a href="./?search=true&series=569038" class="getInfoBtn">CARDS</a>
+                                        <a href="/products/st38.html" class="getInfoBtn">Product Information</a>
+                                      </div>
+                </div>                              </div>
+            </dd>
+          </dl>
+          
+                      
+                      
+          <a class="modalOpen" data-fancybox="group_1" data-src="#ST38-001_p1"><img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-001_p1.png?261124" alt="Mr.0(Crocodile)"></a>
+
+                    
+          <dl class="modalCol" id="ST38-001_p1">
+            <dt>
+              <button class="scrollBtn">button</button>
+              <div class="infoCol">
+                <span>ST38-001</span> | <span>L</span> | <span>LEADER</span>
+              </div>
+              <div class="cardName">Mr.0(Crocodile)</div>
+            </dt>
+            <dd>
+              <div class="frontCol">
+                <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-001_p1.png?261124" alt="Mr.0(Crocodile)">
                 <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
               </div>
               <div class="rightCol">
@@ -1615,6 +1665,56 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           
                       
                       
+          <a class="modalOpen" data-fancybox="group_1" data-src="#ST38-002_p1"><img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-002_p1.png?261124" alt="Ms. Wednesday"></a>
+
+                    
+          <dl class="modalCol" id="ST38-002_p1">
+            <dt>
+              <button class="scrollBtn">button</button>
+              <div class="infoCol">
+                <span>ST38-002</span> | <span>C</span> | <span>CHARACTER</span>
+              </div>
+              <div class="cardName">Ms. Wednesday</div>
+            </dt>
+            <dd>
+              <div class="frontCol">
+                <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-002_p1.png?261124" alt="Ms. Wednesday">
+                <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
+              </div>
+              <div class="rightCol">
+              <div class="backCol">
+                <div class="col2">
+                  <div class="cost"><h3>Cost</h3>5</div>
+                  <div class="attribute">
+                    <h3>Attribute</h3>
+                    <div class="attrIcon"><img src="/images/cardlist/attribute/ico_type02.png" alt="Slash"><i>Slash</i></div>
+
+                  </div>
+                </div>
+                <div class="col2">
+                  <div class="power"><h3>Power</h3>6000</div>
+                  <div class="counter"><h3>Counter</h3>2000</div>
+                </div>
+                <div class="col2">
+                <div class="color"><h3>Color</h3>Blue</div>
+                <div class="block"><h3>Block<br class="spInline"> icon</h3>5</div>
+                </div>
+                <div class="feature"><h3>Type</h3>Baroque Works</div>
+                <div class="text"><h3>Effect</h3>-</div>
+                
+                  <button class="viewChangeBtn cardViewBtn" type="button">Switch to Card</button>
+              </div>
+
+                <div class="getInfo"><h3>Information Obtained</h3>STARTER DECK -Baroque Works- [ST-38]                                    <div class="getInfoBtnCol">
+                    <a href="./?search=true&series=569038" class="getInfoBtn">CARDS</a>
+                                        <a href="/products/st38.html" class="getInfoBtn">Product Information</a>
+                                      </div>
+                </div>                              </div>
+            </dd>
+          </dl>
+          
+                      
+                      
           <a class="modalOpen" data-fancybox="group_1" data-src="#ST38-003"><img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-003.png?261124" alt="Ms. All Sunday"></a>
 
                     
@@ -1629,6 +1729,56 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <dd>
               <div class="frontCol">
                 <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-003.png?261124" alt="Ms. All Sunday">
+                <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
+              </div>
+              <div class="rightCol">
+              <div class="backCol">
+                <div class="col2">
+                  <div class="cost"><h3>Cost</h3>5</div>
+                  <div class="attribute">
+                    <h3>Attribute</h3>
+                    <div class="attrIcon"><img src="/images/cardlist/attribute/ico_type01.png" alt="Strike"><i>Strike</i></div>
+
+                  </div>
+                </div>
+                <div class="col2">
+                  <div class="power"><h3>Power</h3>6000</div>
+                  <div class="counter"><h3>Counter</h3>-</div>
+                </div>
+                <div class="col2">
+                <div class="color"><h3>Color</h3>Blue</div>
+                <div class="block"><h3>Block<br class="spInline"> icon</h3>5</div>
+                </div>
+                <div class="feature"><h3>Type</h3>Baroque Works</div>
+                <div class="text"><h3>Effect</h3>[On Play] Your opponent trashes 1 card from their hand.<br>[On K.O.] Play up to 1 Character card with a type including "Baroque Works" and a cost of 5 or less other than [Ms. All Sunday] from your hand. Then, give up to 1 of your opponent's Characters −2000 power during this turn.</div>
+                
+                  <button class="viewChangeBtn cardViewBtn" type="button">Switch to Card</button>
+              </div>
+
+                <div class="getInfo"><h3>Information Obtained</h3>STARTER DECK -Baroque Works- [ST-38]                                    <div class="getInfoBtnCol">
+                    <a href="./?search=true&series=569038" class="getInfoBtn">CARDS</a>
+                                        <a href="/products/st38.html" class="getInfoBtn">Product Information</a>
+                                      </div>
+                </div>                              </div>
+            </dd>
+          </dl>
+          
+                      
+                      
+          <a class="modalOpen" data-fancybox="group_1" data-src="#ST38-003_p1"><img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-003_p1.png?261124" alt="Ms. All Sunday"></a>
+
+                    
+          <dl class="modalCol" id="ST38-003_p1">
+            <dt>
+              <button class="scrollBtn">button</button>
+              <div class="infoCol">
+                <span>ST38-003</span> | <span>SR</span> | <span>CHARACTER</span>
+              </div>
+              <div class="cardName">Ms. All Sunday</div>
+            </dt>
+            <dd>
+              <div class="frontCol">
+                <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-003_p1.png?261124" alt="Ms. All Sunday">
                 <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
               </div>
               <div class="rightCol">
@@ -1715,6 +1865,56 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           
                       
                       
+          <a class="modalOpen" data-fancybox="group_1" data-src="#ST38-004_p1"><img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-004_p1.png?261124" alt="Miss.Goldenweek(Marianne)"></a>
+
+                    
+          <dl class="modalCol" id="ST38-004_p1">
+            <dt>
+              <button class="scrollBtn">button</button>
+              <div class="infoCol">
+                <span>ST38-004</span> | <span>C</span> | <span>CHARACTER</span>
+              </div>
+              <div class="cardName">Miss.Goldenweek(Marianne)</div>
+            </dt>
+            <dd>
+              <div class="frontCol">
+                <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-004_p1.png?261124" alt="Miss.Goldenweek(Marianne)">
+                <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
+              </div>
+              <div class="rightCol">
+              <div class="backCol">
+                <div class="col2">
+                  <div class="cost"><h3>Cost</h3>4</div>
+                  <div class="attribute">
+                    <h3>Attribute</h3>
+                    <div class="attrIcon"><img src="/images/cardlist/attribute/ico_type05.png" alt="Wisdom"><i>Wisdom</i></div>
+
+                  </div>
+                </div>
+                <div class="col2">
+                  <div class="power"><h3>Power</h3>5000</div>
+                  <div class="counter"><h3>Counter</h3>1000</div>
+                </div>
+                <div class="col2">
+                <div class="color"><h3>Color</h3>Blue</div>
+                <div class="block"><h3>Block<br class="spInline"> icon</h3>5</div>
+                </div>
+                <div class="feature"><h3>Type</h3>Baroque Works</div>
+                <div class="text"><h3>Effect</h3>[On Play]/[On K.O.] Return up to 1 Character with a cost of 2 or less to the owner's hand.</div>
+                
+                  <button class="viewChangeBtn cardViewBtn" type="button">Switch to Card</button>
+              </div>
+
+                <div class="getInfo"><h3>Information Obtained</h3>STARTER DECK -Baroque Works- [ST-38]                                    <div class="getInfoBtnCol">
+                    <a href="./?search=true&series=569038" class="getInfoBtn">CARDS</a>
+                                        <a href="/products/st38.html" class="getInfoBtn">Product Information</a>
+                                      </div>
+                </div>                              </div>
+            </dd>
+          </dl>
+          
+                      
+                      
           <a class="modalOpen" data-fancybox="group_1" data-src="#ST38-005"><img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-005.png?261124" alt="Miss Doublefinger(Zala)"></a>
 
                     
@@ -1729,6 +1929,56 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <dd>
               <div class="frontCol">
                 <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-005.png?261124" alt="Miss Doublefinger(Zala)">
+                <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
+              </div>
+              <div class="rightCol">
+              <div class="backCol">
+                <div class="col2">
+                  <div class="cost"><h3>Cost</h3>4</div>
+                  <div class="attribute">
+                    <h3>Attribute</h3>
+                    <div class="attrIcon"><img src="/images/cardlist/attribute/ico_type02.png" alt="Slash"><i>Slash</i></div>
+
+                  </div>
+                </div>
+                <div class="col2">
+                  <div class="power"><h3>Power</h3>6000</div>
+                  <div class="counter"><h3>Counter</h3>-</div>
+                </div>
+                <div class="col2">
+                <div class="color"><h3>Color</h3>Blue</div>
+                <div class="block"><h3>Block<br class="spInline"> icon</h3>5</div>
+                </div>
+                <div class="feature"><h3>Type</h3>Baroque Works</div>
+                <div class="text"><h3>Effect</h3>[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)<br>[On Play]/[On K.O.] Look at 3 cards from the top of your deck and place them at the top or bottom of the deck in any order. Then, draw 1 card and trash 1 card from your hand.</div>
+                
+                  <button class="viewChangeBtn cardViewBtn" type="button">Switch to Card</button>
+              </div>
+
+                <div class="getInfo"><h3>Information Obtained</h3>STARTER DECK -Baroque Works- [ST-38]                                    <div class="getInfoBtnCol">
+                    <a href="./?search=true&series=569038" class="getInfoBtn">CARDS</a>
+                                        <a href="/products/st38.html" class="getInfoBtn">Product Information</a>
+                                      </div>
+                </div>                              </div>
+            </dd>
+          </dl>
+          
+                      
+                      
+          <a class="modalOpen" data-fancybox="group_1" data-src="#ST38-005_p1"><img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-005_p1.png?261124" alt="Miss Doublefinger(Zala)"></a>
+
+                    
+          <dl class="modalCol" id="ST38-005_p1">
+            <dt>
+              <button class="scrollBtn">button</button>
+              <div class="infoCol">
+                <span>ST38-005</span> | <span>C</span> | <span>CHARACTER</span>
+              </div>
+              <div class="cardName">Miss Doublefinger(Zala)</div>
+            </dt>
+            <dd>
+              <div class="frontCol">
+                <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-005_p1.png?261124" alt="Miss Doublefinger(Zala)">
                 <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
               </div>
               <div class="rightCol">
@@ -1815,6 +2065,56 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           
                       
                       
+          <a class="modalOpen" data-fancybox="group_1" data-src="#ST38-006_p1"><img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-006_p1.png?261124" alt="Miss.Valentine(Mikita)"></a>
+
+                    
+          <dl class="modalCol" id="ST38-006_p1">
+            <dt>
+              <button class="scrollBtn">button</button>
+              <div class="infoCol">
+                <span>ST38-006</span> | <span>C</span> | <span>CHARACTER</span>
+              </div>
+              <div class="cardName">Miss.Valentine(Mikita)</div>
+            </dt>
+            <dd>
+              <div class="frontCol">
+                <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-006_p1.png?261124" alt="Miss.Valentine(Mikita)">
+                <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
+              </div>
+              <div class="rightCol">
+              <div class="backCol">
+                <div class="col2">
+                  <div class="cost"><h3>Cost</h3>4</div>
+                  <div class="attribute">
+                    <h3>Attribute</h3>
+                    <div class="attrIcon"><img src="/images/cardlist/attribute/ico_type01.png" alt="Strike"><i>Strike</i></div>
+
+                  </div>
+                </div>
+                <div class="col2">
+                  <div class="power"><h3>Power</h3>5000</div>
+                  <div class="counter"><h3>Counter</h3>1000</div>
+                </div>
+                <div class="col2">
+                <div class="color"><h3>Color</h3>Blue</div>
+                <div class="block"><h3>Block<br class="spInline"> icon</h3>5</div>
+                </div>
+                <div class="feature"><h3>Type</h3>Baroque Works</div>
+                <div class="text"><h3>Effect</h3>[On K.O.] If your Leader's type includes "Baroque Works", draw 2 cards.</div>
+                
+                  <button class="viewChangeBtn cardViewBtn" type="button">Switch to Card</button>
+              </div>
+
+                <div class="getInfo"><h3>Information Obtained</h3>STARTER DECK -Baroque Works- [ST-38]                                    <div class="getInfoBtnCol">
+                    <a href="./?search=true&series=569038" class="getInfoBtn">CARDS</a>
+                                        <a href="/products/st38.html" class="getInfoBtn">Product Information</a>
+                                      </div>
+                </div>                              </div>
+            </dd>
+          </dl>
+          
+                      
+                      
           <a class="modalOpen" data-fancybox="group_1" data-src="#ST38-007"><img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-007.png?261124" alt="Miss.MerryChristmas(Drophy)"></a>
 
                     
@@ -1829,6 +2129,56 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <dd>
               <div class="frontCol">
                 <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-007.png?261124" alt="Miss.MerryChristmas(Drophy)">
+                <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
+              </div>
+              <div class="rightCol">
+              <div class="backCol">
+                <div class="col2">
+                  <div class="cost"><h3>Cost</h3>3</div>
+                  <div class="attribute">
+                    <h3>Attribute</h3>
+                    <div class="attrIcon"><img src="/images/cardlist/attribute/ico_type02.png" alt="Slash"><i>Slash</i></div>
+
+                  </div>
+                </div>
+                <div class="col2">
+                  <div class="power"><h3>Power</h3>2000</div>
+                  <div class="counter"><h3>Counter</h3>1000</div>
+                </div>
+                <div class="col2">
+                <div class="color"><h3>Color</h3>Blue</div>
+                <div class="block"><h3>Block<br class="spInline"> icon</h3>5</div>
+                </div>
+                <div class="feature"><h3>Type</h3>Baroque Works</div>
+                <div class="text"><h3>Effect</h3>[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)<br>[On K.O.] If you have 4 or less cards in your hand, draw 1 card.</div>
+                
+                  <button class="viewChangeBtn cardViewBtn" type="button">Switch to Card</button>
+              </div>
+
+                <div class="getInfo"><h3>Information Obtained</h3>STARTER DECK -Baroque Works- [ST-38]                                    <div class="getInfoBtnCol">
+                    <a href="./?search=true&series=569038" class="getInfoBtn">CARDS</a>
+                                        <a href="/products/st38.html" class="getInfoBtn">Product Information</a>
+                                      </div>
+                </div>                              </div>
+            </dd>
+          </dl>
+          
+                      
+                      
+          <a class="modalOpen" data-fancybox="group_1" data-src="#ST38-007_p1"><img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-007_p1.png?261124" alt="Miss.MerryChristmas(Drophy)"></a>
+
+                    
+          <dl class="modalCol" id="ST38-007_p1">
+            <dt>
+              <button class="scrollBtn">button</button>
+              <div class="infoCol">
+                <span>ST38-007</span> | <span>C</span> | <span>CHARACTER</span>
+              </div>
+              <div class="cardName">Miss.MerryChristmas(Drophy)</div>
+            </dt>
+            <dd>
+              <div class="frontCol">
+                <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-007_p1.png?261124" alt="Miss.MerryChristmas(Drophy)">
                 <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
               </div>
               <div class="rightCol">
@@ -1915,6 +2265,56 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           
                       
                       
+          <a class="modalOpen" data-fancybox="group_1" data-src="#ST38-008_p1"><img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-008_p1.png?261124" alt="Mr.0(Crocodile)"></a>
+
+                    
+          <dl class="modalCol" id="ST38-008_p1">
+            <dt>
+              <button class="scrollBtn">button</button>
+              <div class="infoCol">
+                <span>ST38-008</span> | <span>SR</span> | <span>CHARACTER</span>
+              </div>
+              <div class="cardName">Mr.0(Crocodile)</div>
+            </dt>
+            <dd>
+              <div class="frontCol">
+                <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-008_p1.png?261124" alt="Mr.0(Crocodile)">
+                <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
+              </div>
+              <div class="rightCol">
+              <div class="backCol">
+                <div class="col2">
+                  <div class="cost"><h3>Cost</h3>7</div>
+                  <div class="attribute">
+                    <h3>Attribute</h3>
+                    <div class="attrIcon"><img src="/images/cardlist/attribute/ico_type03.png" alt="Special"><i>Special</i></div>
+
+                  </div>
+                </div>
+                <div class="col2">
+                  <div class="power"><h3>Power</h3>7000</div>
+                  <div class="counter"><h3>Counter</h3>-</div>
+                </div>
+                <div class="col2">
+                <div class="color"><h3>Color</h3>Black</div>
+                <div class="block"><h3>Block<br class="spInline"> icon</h3>5</div>
+                </div>
+                <div class="feature"><h3>Type</h3>The Seven Warlords of the Sea/Baroque Works</div>
+                <div class="text"><h3>Effect</h3>[On Play]/[On K.O.] Choose one:<br>• Play up to 1 Character card with a type including "Baroque Works" and a cost of 5 or less from your trash.<br>• K.O. up to 1 of your opponent's Characters with a cost of 5 or less.</div>
+                
+                  <button class="viewChangeBtn cardViewBtn" type="button">Switch to Card</button>
+              </div>
+
+                <div class="getInfo"><h3>Information Obtained</h3>STARTER DECK -Baroque Works- [ST-38]                                    <div class="getInfoBtnCol">
+                    <a href="./?search=true&series=569038" class="getInfoBtn">CARDS</a>
+                                        <a href="/products/st38.html" class="getInfoBtn">Product Information</a>
+                                      </div>
+                </div>                              </div>
+            </dd>
+          </dl>
+          
+                      
+                      
           <a class="modalOpen" data-fancybox="group_1" data-src="#ST38-009"><img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-009.png?261124" alt="Mr.1(Daz.Bonez)"></a>
 
                     
@@ -1929,6 +2329,56 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <dd>
               <div class="frontCol">
                 <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-009.png?261124" alt="Mr.1(Daz.Bonez)">
+                <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
+              </div>
+              <div class="rightCol">
+              <div class="backCol">
+                <div class="col2">
+                  <div class="cost"><h3>Cost</h3>5</div>
+                  <div class="attribute">
+                    <h3>Attribute</h3>
+                    <div class="attrIcon"><img src="/images/cardlist/attribute/ico_type02.png" alt="Slash"><i>Slash</i></div>
+
+                  </div>
+                </div>
+                <div class="col2">
+                  <div class="power"><h3>Power</h3>6000</div>
+                  <div class="counter"><h3>Counter</h3>-</div>
+                </div>
+                <div class="col2">
+                <div class="color"><h3>Color</h3>Black</div>
+                <div class="block"><h3>Block<br class="spInline"> icon</h3>5</div>
+                </div>
+                <div class="feature"><h3>Type</h3>Baroque Works</div>
+                <div class="text"><h3>Effect</h3>If you have 10 or more cards in your trash, this Character gains [Rush].<br>(This card can attack on the turn in which it is played.)</div>
+                
+                  <button class="viewChangeBtn cardViewBtn" type="button">Switch to Card</button>
+              </div>
+
+                <div class="getInfo"><h3>Information Obtained</h3>STARTER DECK -Baroque Works- [ST-38]                                    <div class="getInfoBtnCol">
+                    <a href="./?search=true&series=569038" class="getInfoBtn">CARDS</a>
+                                        <a href="/products/st38.html" class="getInfoBtn">Product Information</a>
+                                      </div>
+                </div>                              </div>
+            </dd>
+          </dl>
+          
+                      
+                      
+          <a class="modalOpen" data-fancybox="group_1" data-src="#ST38-009_p1"><img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-009_p1.png?261124" alt="Mr.1(Daz.Bonez)"></a>
+
+                    
+          <dl class="modalCol" id="ST38-009_p1">
+            <dt>
+              <button class="scrollBtn">button</button>
+              <div class="infoCol">
+                <span>ST38-009</span> | <span>C</span> | <span>CHARACTER</span>
+              </div>
+              <div class="cardName">Mr.1(Daz.Bonez)</div>
+            </dt>
+            <dd>
+              <div class="frontCol">
+                <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-009_p1.png?261124" alt="Mr.1(Daz.Bonez)">
                 <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
               </div>
               <div class="rightCol">
@@ -2015,6 +2465,56 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           
                       
                       
+          <a class="modalOpen" data-fancybox="group_1" data-src="#ST38-010_p1"><img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-010_p1.png?261124" alt="Mr.2.Bon.Kurei(Bentham)"></a>
+
+                    
+          <dl class="modalCol" id="ST38-010_p1">
+            <dt>
+              <button class="scrollBtn">button</button>
+              <div class="infoCol">
+                <span>ST38-010</span> | <span>C</span> | <span>CHARACTER</span>
+              </div>
+              <div class="cardName">Mr.2.Bon.Kurei(Bentham)</div>
+            </dt>
+            <dd>
+              <div class="frontCol">
+                <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-010_p1.png?261124" alt="Mr.2.Bon.Kurei(Bentham)">
+                <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
+              </div>
+              <div class="rightCol">
+              <div class="backCol">
+                <div class="col2">
+                  <div class="cost"><h3>Cost</h3>4</div>
+                  <div class="attribute">
+                    <h3>Attribute</h3>
+                    <div class="attrIcon"><img src="/images/cardlist/attribute/ico_type01.png" alt="Strike"><i>Strike</i></div>
+
+                  </div>
+                </div>
+                <div class="col2">
+                  <div class="power"><h3>Power</h3>2000</div>
+                  <div class="counter"><h3>Counter</h3>2000</div>
+                </div>
+                <div class="col2">
+                <div class="color"><h3>Color</h3>Black</div>
+                <div class="block"><h3>Block<br class="spInline"> icon</h3>5</div>
+                </div>
+                <div class="feature"><h3>Type</h3>Baroque Works</div>
+                <div class="text"><h3>Effect</h3>[On K.O.] Play up to 1 Character card with a type including "Baroque Works" and a cost of 5 or less from your hand.</div>
+                
+                  <button class="viewChangeBtn cardViewBtn" type="button">Switch to Card</button>
+              </div>
+
+                <div class="getInfo"><h3>Information Obtained</h3>STARTER DECK -Baroque Works- [ST-38]                                    <div class="getInfoBtnCol">
+                    <a href="./?search=true&series=569038" class="getInfoBtn">CARDS</a>
+                                        <a href="/products/st38.html" class="getInfoBtn">Product Information</a>
+                                      </div>
+                </div>                              </div>
+            </dd>
+          </dl>
+          
+                      
+                      
           <a class="modalOpen" data-fancybox="group_1" data-src="#ST38-011"><img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-011.png?261124" alt="Mr.3(Galdino)"></a>
 
                     
@@ -2029,6 +2529,56 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <dd>
               <div class="frontCol">
                 <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-011.png?261124" alt="Mr.3(Galdino)">
+                <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
+              </div>
+              <div class="rightCol">
+              <div class="backCol">
+                <div class="col2">
+                  <div class="cost"><h3>Cost</h3>3</div>
+                  <div class="attribute">
+                    <h3>Attribute</h3>
+                    <div class="attrIcon"><img src="/images/cardlist/attribute/ico_type03.png" alt="Special"><i>Special</i></div>
+
+                  </div>
+                </div>
+                <div class="col2">
+                  <div class="power"><h3>Power</h3>2000</div>
+                  <div class="counter"><h3>Counter</h3>2000</div>
+                </div>
+                <div class="col2">
+                <div class="color"><h3>Color</h3>Black</div>
+                <div class="block"><h3>Block<br class="spInline"> icon</h3>5</div>
+                </div>
+                <div class="feature"><h3>Type</h3>Baroque Works</div>
+                <div class="text"><h3>Effect</h3>[On Play] Draw 1 card and trash 1 card from your hand.<br>[On K.O.] K.O. up to 1 of your opponent's Characters with a cost of 2 or less.</div>
+                
+                  <button class="viewChangeBtn cardViewBtn" type="button">Switch to Card</button>
+              </div>
+
+                <div class="getInfo"><h3>Information Obtained</h3>STARTER DECK -Baroque Works- [ST-38]                                    <div class="getInfoBtnCol">
+                    <a href="./?search=true&series=569038" class="getInfoBtn">CARDS</a>
+                                        <a href="/products/st38.html" class="getInfoBtn">Product Information</a>
+                                      </div>
+                </div>                              </div>
+            </dd>
+          </dl>
+          
+                      
+                      
+          <a class="modalOpen" data-fancybox="group_1" data-src="#ST38-011_p1"><img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-011_p1.png?261124" alt="Mr.3(Galdino)"></a>
+
+                    
+          <dl class="modalCol" id="ST38-011_p1">
+            <dt>
+              <button class="scrollBtn">button</button>
+              <div class="infoCol">
+                <span>ST38-011</span> | <span>C</span> | <span>CHARACTER</span>
+              </div>
+              <div class="cardName">Mr.3(Galdino)</div>
+            </dt>
+            <dd>
+              <div class="frontCol">
+                <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-011_p1.png?261124" alt="Mr.3(Galdino)">
                 <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
               </div>
               <div class="rightCol">
@@ -2115,6 +2665,56 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           
                       
                       
+          <a class="modalOpen" data-fancybox="group_1" data-src="#ST38-012_p1"><img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-012_p1.png?261124" alt="Mr.4(Babe)"></a>
+
+                    
+          <dl class="modalCol" id="ST38-012_p1">
+            <dt>
+              <button class="scrollBtn">button</button>
+              <div class="infoCol">
+                <span>ST38-012</span> | <span>C</span> | <span>CHARACTER</span>
+              </div>
+              <div class="cardName">Mr.4(Babe)</div>
+            </dt>
+            <dd>
+              <div class="frontCol">
+                <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-012_p1.png?261124" alt="Mr.4(Babe)">
+                <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
+              </div>
+              <div class="rightCol">
+              <div class="backCol">
+                <div class="col2">
+                  <div class="cost"><h3>Cost</h3>5</div>
+                  <div class="attribute">
+                    <h3>Attribute</h3>
+                    <div class="attrIcon"><img src="/images/cardlist/attribute/ico_type01.png" alt="Strike"><i>Strike</i></div>
+
+                  </div>
+                </div>
+                <div class="col2">
+                  <div class="power"><h3>Power</h3>6000</div>
+                  <div class="counter"><h3>Counter</h3>1000</div>
+                </div>
+                <div class="col2">
+                <div class="color"><h3>Color</h3>Black</div>
+                <div class="block"><h3>Block<br class="spInline"> icon</h3>5</div>
+                </div>
+                <div class="feature"><h3>Type</h3>Baroque Works</div>
+                <div class="text"><h3>Effect</h3>[Activate: Main] [Once Per Turn] You may place 2 cards with a type including "Baroque Works" from your trash at the bottom of your deck in any order: This Character gains +2000 power until the end of your opponent's next End Phase.</div>
+                
+                  <button class="viewChangeBtn cardViewBtn" type="button">Switch to Card</button>
+              </div>
+
+                <div class="getInfo"><h3>Information Obtained</h3>STARTER DECK -Baroque Works- [ST-38]                                    <div class="getInfoBtnCol">
+                    <a href="./?search=true&series=569038" class="getInfoBtn">CARDS</a>
+                                        <a href="/products/st38.html" class="getInfoBtn">Product Information</a>
+                                      </div>
+                </div>                              </div>
+            </dd>
+          </dl>
+          
+                      
+                      
           <a class="modalOpen" data-fancybox="group_1" data-src="#ST38-013"><img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-013.png?261124" alt="Mr.5(Gem)"></a>
 
                     
@@ -2129,6 +2729,56 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <dd>
               <div class="frontCol">
                 <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-013.png?261124" alt="Mr.5(Gem)">
+                <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
+              </div>
+              <div class="rightCol">
+              <div class="backCol">
+                <div class="col2">
+                  <div class="cost"><h3>Cost</h3>6</div>
+                  <div class="attribute">
+                    <h3>Attribute</h3>
+                    <div class="attrIcon"><img src="/images/cardlist/attribute/ico_type03.png" alt="Special"><i>Special</i></div>
+
+                  </div>
+                </div>
+                <div class="col2">
+                  <div class="power"><h3>Power</h3>7000</div>
+                  <div class="counter"><h3>Counter</h3>1000</div>
+                </div>
+                <div class="col2">
+                <div class="color"><h3>Color</h3>Black</div>
+                <div class="block"><h3>Block<br class="spInline"> icon</h3>5</div>
+                </div>
+                <div class="feature"><h3>Type</h3>Baroque Works</div>
+                <div class="text"><h3>Effect</h3>[On Play] If your Leader's type includes "Baroque Works" and your opponent has 2 or more Characters with a base cost of 4 or more, K.O. up to 1 of your opponent's Characters with a cost of 5 or less.<br>[On K.O.] If your opponent has 6 or more cards in their hand, your opponent trashes 2 cards from their hand.</div>
+                
+                  <button class="viewChangeBtn cardViewBtn" type="button">Switch to Card</button>
+              </div>
+
+                <div class="getInfo"><h3>Information Obtained</h3>STARTER DECK -Baroque Works- [ST-38]                                    <div class="getInfoBtnCol">
+                    <a href="./?search=true&series=569038" class="getInfoBtn">CARDS</a>
+                                        <a href="/products/st38.html" class="getInfoBtn">Product Information</a>
+                                      </div>
+                </div>                              </div>
+            </dd>
+          </dl>
+          
+                      
+                      
+          <a class="modalOpen" data-fancybox="group_1" data-src="#ST38-013_p1"><img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-013_p1.png?261124" alt="Mr.5(Gem)"></a>
+
+                    
+          <dl class="modalCol" id="ST38-013_p1">
+            <dt>
+              <button class="scrollBtn">button</button>
+              <div class="infoCol">
+                <span>ST38-013</span> | <span>C</span> | <span>CHARACTER</span>
+              </div>
+              <div class="cardName">Mr.5(Gem)</div>
+            </dt>
+            <dd>
+              <div class="frontCol">
+                <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-013_p1.png?261124" alt="Mr.5(Gem)">
                 <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
               </div>
               <div class="rightCol">
@@ -2215,6 +2865,56 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           
                       
                       
+          <a class="modalOpen" data-fancybox="group_1" data-src="#ST38-014_p1"><img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-014_p1.png?261124" alt="Mr.9"></a>
+
+                    
+          <dl class="modalCol" id="ST38-014_p1">
+            <dt>
+              <button class="scrollBtn">button</button>
+              <div class="infoCol">
+                <span>ST38-014</span> | <span>C</span> | <span>CHARACTER</span>
+              </div>
+              <div class="cardName">Mr.9</div>
+            </dt>
+            <dd>
+              <div class="frontCol">
+                <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-014_p1.png?261124" alt="Mr.9">
+                <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
+              </div>
+              <div class="rightCol">
+              <div class="backCol">
+                <div class="col2">
+                  <div class="cost"><h3>Cost</h3>4</div>
+                  <div class="attribute">
+                    <h3>Attribute</h3>
+                    <div class="attrIcon"><img src="/images/cardlist/attribute/ico_type01.png" alt="Strike"><i>Strike</i></div>
+
+                  </div>
+                </div>
+                <div class="col2">
+                  <div class="power"><h3>Power</h3>6000</div>
+                  <div class="counter"><h3>Counter</h3>1000</div>
+                </div>
+                <div class="col2">
+                <div class="color"><h3>Color</h3>Black</div>
+                <div class="block"><h3>Block<br class="spInline"> icon</h3>5</div>
+                </div>
+                <div class="feature"><h3>Type</h3>Baroque Works</div>
+                <div class="text"><h3>Effect</h3>-</div>
+                
+                  <button class="viewChangeBtn cardViewBtn" type="button">Switch to Card</button>
+              </div>
+
+                <div class="getInfo"><h3>Information Obtained</h3>STARTER DECK -Baroque Works- [ST-38]                                    <div class="getInfoBtnCol">
+                    <a href="./?search=true&series=569038" class="getInfoBtn">CARDS</a>
+                                        <a href="/products/st38.html" class="getInfoBtn">Product Information</a>
+                                      </div>
+                </div>                              </div>
+            </dd>
+          </dl>
+          
+                      
+                      
           <a class="modalOpen" data-fancybox="group_1" data-src="#ST38-015"><img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-015.png?261124" alt="Don&#039;t Be So Full of Yourself. Fish Bait."></a>
 
                     
@@ -2229,6 +2929,56 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <dd>
               <div class="frontCol">
                 <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-015.png?261124" alt="Don&#039;t Be So Full of Yourself. Fish Bait.">
+                <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
+              </div>
+              <div class="rightCol">
+              <div class="backCol">
+                <div class="col2">
+                  <div class="cost"><h3>Cost</h3>1</div>
+                  <div class="attribute">
+                    <h3>Attribute</h3>
+                    <div class="attrIcon">-<i></i></div>
+
+                  </div>
+                </div>
+                <div class="col2">
+                  <div class="power"><h3>Power</h3>-</div>
+                  <div class="counter"><h3>Counter</h3>-</div>
+                </div>
+                <div class="col2">
+                <div class="color"><h3>Color</h3>Blue</div>
+                <div class="block"><h3>Block<br class="spInline"> icon</h3>5</div>
+                </div>
+                <div class="feature"><h3>Type</h3>The Seven Warlords of the Sea/Baroque Works</div>
+                <div class="text"><h3>Effect</h3>[Main] If your Leader's type includes "Baroque Works", return up to 1 Character with a cost of 2 or less to the owner's hand or place it at the bottom of the owner's deck.<br>[Counter] Your Leader gains +3000 power during this battle.</div>
+                
+                  <button class="viewChangeBtn cardViewBtn" type="button">Switch to Card</button>
+              </div>
+
+                <div class="getInfo"><h3>Information Obtained</h3>STARTER DECK -Baroque Works- [ST-38]                                    <div class="getInfoBtnCol">
+                    <a href="./?search=true&series=569038" class="getInfoBtn">CARDS</a>
+                                        <a href="/products/st38.html" class="getInfoBtn">Product Information</a>
+                                      </div>
+                </div>                              </div>
+            </dd>
+          </dl>
+          
+                      
+                      
+          <a class="modalOpen" data-fancybox="group_1" data-src="#ST38-015_p1"><img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-015_p1.png?261124" alt="Don&#039;t Be So Full of Yourself. Fish Bait."></a>
+
+                    
+          <dl class="modalCol" id="ST38-015_p1">
+            <dt>
+              <button class="scrollBtn">button</button>
+              <div class="infoCol">
+                <span>ST38-015</span> | <span>C</span> | <span>EVENT</span>
+              </div>
+              <div class="cardName">Don&#039;t Be So Full of Yourself. Fish Bait.</div>
+            </dt>
+            <dd>
+              <div class="frontCol">
+                <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-015_p1.png?261124" alt="Don&#039;t Be So Full of Yourself. Fish Bait.">
                 <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
               </div>
               <div class="rightCol">
@@ -2315,6 +3065,56 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           
                       
                       
+          <a class="modalOpen" data-fancybox="group_1" data-src="#ST38-016_p1"><img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-016_p1.png?261124" alt="Do You Realize Who I Am?!"></a>
+
+                    
+          <dl class="modalCol" id="ST38-016_p1">
+            <dt>
+              <button class="scrollBtn">button</button>
+              <div class="infoCol">
+                <span>ST38-016</span> | <span>C</span> | <span>EVENT</span>
+              </div>
+              <div class="cardName">Do You Realize Who I Am?!</div>
+            </dt>
+            <dd>
+              <div class="frontCol">
+                <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-016_p1.png?261124" alt="Do You Realize Who I Am?!">
+                <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
+              </div>
+              <div class="rightCol">
+              <div class="backCol">
+                <div class="col2">
+                  <div class="cost"><h3>Cost</h3>1</div>
+                  <div class="attribute">
+                    <h3>Attribute</h3>
+                    <div class="attrIcon">-<i></i></div>
+
+                  </div>
+                </div>
+                <div class="col2">
+                  <div class="power"><h3>Power</h3>-</div>
+                  <div class="counter"><h3>Counter</h3>-</div>
+                </div>
+                <div class="col2">
+                <div class="color"><h3>Color</h3>Black</div>
+                <div class="block"><h3>Block<br class="spInline"> icon</h3>5</div>
+                </div>
+                <div class="feature"><h3>Type</h3>The Seven Warlords of the Sea/Baroque Works</div>
+                <div class="text"><h3>Effect</h3>[Main] You may rest 1 of your DON!! cards: Add up to 1 card with a type including "Baroque Works" from your trash to your hand.<br>[Counter] If you have 10 or more cards in your trash, up to 1 of your Leader or Character cards gains +4000 power during this battle.</div>
+                
+                  <button class="viewChangeBtn cardViewBtn" type="button">Switch to Card</button>
+              </div>
+
+                <div class="getInfo"><h3>Information Obtained</h3>STARTER DECK -Baroque Works- [ST-38]                                    <div class="getInfoBtnCol">
+                    <a href="./?search=true&series=569038" class="getInfoBtn">CARDS</a>
+                                        <a href="/products/st38.html" class="getInfoBtn">Product Information</a>
+                                      </div>
+                </div>                              </div>
+            </dd>
+          </dl>
+          
+                      
+                      
           <a class="modalOpen" data-fancybox="group_1" data-src="#ST38-017"><img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-017.png?261124" alt="I&#039;ve Won. Soon the Poison Will Start to Take Effect."></a>
 
                     
@@ -2329,6 +3129,56 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <dd>
               <div class="frontCol">
                 <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-017.png?261124" alt="I&#039;ve Won. Soon the Poison Will Start to Take Effect.">
+                <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
+              </div>
+              <div class="rightCol">
+              <div class="backCol">
+                <div class="col2">
+                  <div class="cost"><h3>Cost</h3>5</div>
+                  <div class="attribute">
+                    <h3>Attribute</h3>
+                    <div class="attrIcon">-<i></i></div>
+
+                  </div>
+                </div>
+                <div class="col2">
+                  <div class="power"><h3>Power</h3>-</div>
+                  <div class="counter"><h3>Counter</h3>-</div>
+                </div>
+                <div class="col2">
+                <div class="color"><h3>Color</h3>Black</div>
+                <div class="block"><h3>Block<br class="spInline"> icon</h3>5</div>
+                </div>
+                <div class="feature"><h3>Type</h3>The Seven Warlords of the Sea/Baroque Works</div>
+                <div class="text"><h3>Effect</h3>[Main] K.O. up to 1 of your opponent's Characters with a cost of 5 or less. Then, K.O. up to 1 of your Characters with a type including "Baroque Works".</div>
+                <div class="trigger"><h3>Trigger</h3>[Trigger] Activate this card's [Main] effect.</div>
+                  <button class="viewChangeBtn cardViewBtn" type="button">Switch to Card</button>
+              </div>
+
+                <div class="getInfo"><h3>Information Obtained</h3>STARTER DECK -Baroque Works- [ST-38]                                    <div class="getInfoBtnCol">
+                    <a href="./?search=true&series=569038" class="getInfoBtn">CARDS</a>
+                                        <a href="/products/st38.html" class="getInfoBtn">Product Information</a>
+                                      </div>
+                </div>                              </div>
+            </dd>
+          </dl>
+          
+                      
+                      
+          <a class="modalOpen" data-fancybox="group_1" data-src="#ST38-017_p1"><img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-017_p1.png?261124" alt="I&#039;ve Won. Soon the Poison Will Start to Take Effect."></a>
+
+                    
+          <dl class="modalCol" id="ST38-017_p1">
+            <dt>
+              <button class="scrollBtn">button</button>
+              <div class="infoCol">
+                <span>ST38-017</span> | <span>C</span> | <span>EVENT</span>
+              </div>
+              <div class="cardName">I&#039;ve Won. Soon the Poison Will Start to Take Effect.</div>
+            </dt>
+            <dd>
+              <div class="frontCol">
+                <img class="lazy" src="/images/cardlist/dummy.gif" data-src="../images/cardlist/card/ST38-017_p1.png?261124" alt="I&#039;ve Won. Soon the Poison Will Start to Take Effect.">
                 <button class="viewChangeBtn textViewBtn" type="button">Switch to Text</button>
               </div>
               <div class="rightCol">
