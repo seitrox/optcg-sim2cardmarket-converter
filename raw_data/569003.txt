@@ -1507,9 +1507,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </div>
 
           <div class="pagerCol top">
-            <a href="javascript:void(0);" class="prevBtn"></a>
+            <a href="javascript:void(0);" class="prevBtn" aria-label="Previous Page"></a>
             <div class="pagerColInner"><div class="pager"></div></div>
-            <a href="javascript:void(0);" class="nextBtn"></a>
+            <a href="javascript:void(0);" class="nextBtn" aria-label="Next Page"></a>
           </div>
         </div>
         
@@ -2367,9 +2367,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             
             <div class="pagerWrap">
             <div class="pagerCol foot">
-                <a href="javascript:void(0);" class="prevBtn"></a>
+                <a href="javascript:void(0);" class="prevBtn" aria-label="Previous Page"></a>
                 <div class="pagerColInner"><div class="pager"></div></div>
-                <a href="javascript:void(0);" class="nextBtn"></a>
+                <a href="javascript:void(0);" class="nextBtn" aria-label="Next Page"></a>
               </div>
             </div>
                       </div>
